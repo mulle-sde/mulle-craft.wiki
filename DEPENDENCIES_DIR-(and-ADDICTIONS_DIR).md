@@ -4,5 +4,9 @@ In the case of multiple projects in a sourcetree, the `DEPENDENCIES_DIR` is shar
 * If mulle-craft or mulle-sde (or the environment) set `DEPENDENCIES_DIR`, then the cmake files should not modify this value. 
 * the cmake files should use a default for `DEPENDENCIES_DIR`, if not set, so that the project can build without mulle-sde.
 
+Questions:
+
+* If run outside of **mulle-sde**, should **mulle-craft** define `DEPENDENCIES_DIR` ?
+
 
 
