@@ -7,6 +7,8 @@ In the case of multiple projects in a sourcetree, the `DEPENDENCIES_DIR` is shar
 Questions:
 
 * If run outside of **mulle-sde**, should **mulle-craft** define `DEPENDENCIES_DIR` ?
+ Answer is yes, since **mulle-sde** is still capabable of crafting sourcetrees.
+
 
 
 
