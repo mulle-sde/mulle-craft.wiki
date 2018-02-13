@@ -1,4 +1,4 @@
-Generally `DEPENDENCIES_DIR` is **dependencies**. So why is it a variable ?
+Generally `DEPENDENCIES_DIR` is **`dependencies`**. So why is it a variable ?
 In the case of multiple projects in a sourcetree, the DEPENDENCIES_DIR is shared amongst the projects.
 
 * If mulle-craft or mulle-sde (or the environment) set `DEPENDENCIES_DIR`, then the cmake files should not modify this value. 
